@@ -7,8 +7,8 @@ import { TypeWriter } from "@/components/TypeWriter";
 import { useUser, useClerk } from "@clerk/react";
 
 const NAV_CARDS = [
-  { href: "/chat",     icon: "○", label: "speak",    desc: "talk to the void. it listens without judgment." },
-  { href: "/diary",    icon: "◫", label: "write",    desc: "encrypted diary. private, secure, yours alone." },
+  { href: "/chat",     icon: "○", label: "speak",    desc: "offline for now. real helplines inside." },
+  { href: "/diary",    icon: "◫", label: "write",    desc: "offline for now. it can't save entries." },
   { href: "/breathe",  icon: "◎", label: "breathe",  desc: "dissolve into stillness. a guided vortex." },
   { href: "/reflect",  icon: "◇", label: "reflect",  desc: "a daily prompt. answer only to yourself." },
   { href: "/manifest", icon: "◈", label: "manifest", desc: "leave a message for your future self." },

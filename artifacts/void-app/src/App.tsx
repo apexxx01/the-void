@@ -15,8 +15,9 @@ import Landing from "@/pages/Landing";
 import Login from "@/pages/Login";
 import SignUpPage from "@/pages/SignUp";
 import Dashboard from "@/pages/Dashboard";
-import Chat from "@/pages/Chat";
-import Diary from "@/pages/Diary";
+// Chat.tsx and Diary.tsx need the API server, which is not deployed.
+// Swap them back in below once it is.
+import Resting from "@/pages/Resting";
 import Breathe from "@/pages/Breathe";
 import Reflect from "@/pages/Reflect";
 import Manifest from "@/pages/Manifest";
@@ -81,8 +82,8 @@ function Router() {
       <Route path="/sign-in/*?" component={Login} />
       <Route path="/sign-up/*?" component={SignUpPage} />
       <Route path="/dashboard"><ProtectedRoute component={Dashboard} /></Route>
-      <Route path="/chat"><ProtectedRoute component={Chat} /></Route>
-      <Route path="/diary"><ProtectedRoute component={Diary} /></Route>
+      <Route path="/chat"><Resting feature="chat" /></Route>
+      <Route path="/diary"><Resting feature="diary" /></Route>
       <Route path="/breathe"><ProtectedRoute component={Breathe} /></Route>
       <Route path="/reflect"><ProtectedRoute component={Reflect} /></Route>
       <Route path="/manifest"><ProtectedRoute component={Manifest} /></Route>

@@ -4,6 +4,10 @@ A quiet, dark web space for moments of anxiety: write it out, breathe, ground yo
 
 **Live: [the-void-space.vercel.app](https://the-void-space.vercel.app)**
 
+## Status
+
+An early project, no longer actively maintained. The live site is the frontend only, because the API server is not deployed. Chat and Diary are offline there and say so. Breathe, Ground, Letter, Manifest, Mood and the SOS helplines work without it.
+
 ## What's in it
 
 - **Chat:** talk to the void. Replies come from an OpenAI model with a supportive, mental-health-aware system prompt.

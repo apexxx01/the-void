@@ -1,4 +1,5 @@
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
+import { HelplineList } from "@/components/HelplineList";
 
 interface SOSModalProps {
   open: boolean;
@@ -15,27 +16,8 @@ export function SOSModal({ open, onOpenChange }: SOSModalProps) {
             Please reach out. Someone wants to listen.
           </DialogDescription>
         </DialogHeader>
-        <div className="flex flex-col gap-6 py-6">
-          <div className="flex flex-col gap-2 p-4 border border-white/10 hover:border-white/30 transition-colors">
-            <span className="text-sm text-white/50">iCall</span>
-            <a href="tel:9152987821" className="text-2xl hover:text-white/80 transition-colors" data-testid="link-call-icall">
-              9152987821
-            </a>
-          </div>
-          
-          <div className="flex flex-col gap-2 p-4 border border-white/10 hover:border-white/30 transition-colors">
-            <span className="text-sm text-white/50">AASRA</span>
-            <a href="tel:9820466627" className="text-2xl hover:text-white/80 transition-colors" data-testid="link-call-aasra">
-              9820466627
-            </a>
-          </div>
-          
-          <div className="flex flex-col gap-2 p-4 border border-white/10 hover:border-white/30 transition-colors">
-            <span className="text-sm text-white/50">Vandrevala Foundation</span>
-            <a href="tel:1860-2662-345" className="text-2xl hover:text-white/80 transition-colors" data-testid="link-call-vandrevala">
-              1860-2662-345
-            </a>
-          </div>
+        <div className="py-6">
+          <HelplineList />
         </div>
       </DialogContent>
     </Dialog>
